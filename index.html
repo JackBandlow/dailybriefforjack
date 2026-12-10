@@ -186,9 +186,11 @@ footer a{color:var(--ink)}
     </ul>
     <h4>Level Up</h4>
     <ul><li><b>Example tip one.</b> A practical, specific tip on focus or planning, with a reference you can check.</li>
-      <li><b>Example tip two.</b> A second practical tip, for example on learning faster or using AI better.</li></ul>
+      <li><b>Example tip two.</b> A second practical tip, for example on learning faster or negotiating.</li></ul>
     <h4>Learn</h4>
     <ul><li><b>Example concept.</b> One advanced idea explained simply in five sentences or less, with references. Learn is included for every reader.</li></ul>
+    <h4>AI/ML</h4>
+    <p style="margin:0 0 4px"><b>Example piece.</b> One AI or machine learning idea in eight to ten sentences, theory one day and practice the next, with references. Included for every reader.</p>
   </div>
 </section>
 
@@ -247,7 +249,7 @@ footer a{color:var(--ink)}
     ["Construction, Infrastructure & Manufacturing","Big projects, building, factories, supply chains and industrial policy."],
     ["Science & Health","Research findings, medicine, public health and discoveries."],
     ["Energy & Climate","Oil, gas, power, renewables and climate policy and data."],
-    ["Level Up","Two practical tips a day on productivity, focus, learning and using AI better. Not news."]
+    ["Level Up","Two practical tips a day on productivity, focus and learning. Not news."]
   ];
   var DEFAULTS = ["US","Business","AI","Global"];
   var grid = document.getElementById('topicGrid');
@@ -259,7 +261,10 @@ footer a{color:var(--ink)}
   });
   // Learn is always included for everyone (not a selectable topic, no Kit tag)
   (function(){ var c = document.createElement('div'); c.className = 'card';
-    c.innerHTML = '<span class="badge">Always included</span><h3>Learn</h3><p>Two advanced concepts a day, explained simply in five sentences or less. Fields rotate: AI, law, construction &amp; engineering, finance, science &amp; technology.</p>';
+    c.innerHTML = '<span class="badge">Always included</span><h3>Learn</h3><p>Two advanced concepts a day, explained simply in five sentences or less. Fields rotate: history &amp; government, law, construction &amp; engineering, finance, science &amp; technology.</p>';
+    grid.appendChild(c); })();
+  (function(){ var c = document.createElement('div'); c.className = 'card';
+    c.innerHTML = '<span class="badge">Always included</span><h3>AI/ML</h3><p>One deeper piece a day for people who work with AI: theory one day, practice the next, at professional or expert level.</p>';
     grid.appendChild(c); })();
   // Step 2 panel (same for both forms): about you + topics. Nothing is sent until "Subscribe".
   function buildMore(form, n){
