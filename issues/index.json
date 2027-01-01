@@ -1,5 +1,11 @@
 [
  {
+  "date": "2027-01-01",
+  "label": "Friday, January 1, 2027",
+  "subject": "Daily Brief - Fri, Jan 1",
+  "kind": "daily"
+ },
+ {
   "date": "2026-12-31",
   "label": "Thursday, December 31, 2026",
   "subject": "Daily Brief - Thu, Dec 31",
