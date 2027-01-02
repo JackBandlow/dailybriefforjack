@@ -1,5 +1,11 @@
 [
  {
+  "date": "2027-01-02-deepdive",
+  "label": "Deep Dive: Saturday, January 2, 2027",
+  "subject": "Deep Dive - Sat, Jan 2",
+  "kind": "deepdive"
+ },
+ {
   "date": "2027-01-01",
   "label": "Friday, January 1, 2027",
   "subject": "Daily Brief - Fri, Jan 1",
